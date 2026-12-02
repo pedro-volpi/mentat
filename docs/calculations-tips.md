@@ -102,19 +102,19 @@ Não é necessário que o reescalonamento resolva diretamente o problema: basta 
 Escolha uma base conveniente $B$, próxima de ambos os fatores.
 
 $$
-x=B+p,\qquad y=B+q
+x=B+\Delta x,\qquad y=B+\Delta y
 $$
 
 Então:
 
 $$
-\boxed{xy=B(x+y-B)+pq}
+xy=B(x+y-B)+ \Delta x \Delta y
 $$
 
 Ou, equivalentemente:
 
 $$
-(B+p)(B+q)=B(B+p+q)+pq
+\boxed{xy=B(B+ \Delta x + \Delta y) + \Delta x \Delta y}
 $$
 
 A vantagem sobre a expansão distributiva convencional é reduzir o problema a apenas dois produtos: um envolvendo a base conveniente e outro envolvendo os desvios.
